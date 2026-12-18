@@ -6,33 +6,62 @@
 
 ==/UserStyle== */
 @-moz-document domain("alza.sk") {
-  body {
-    zoom: 1.1;
-  }
+  @-moz-document domain("alza.sk") {
+    body {
+      zoom: 1.1;
+    }
 
-  #page {
-    width: 100% !important;
-  }
+    #page {
+      width: 100% !important;
+      max-width: 1310px;
+    }
 
-  #page>*:not(#content0c) {
-    display: none;
+    .layout-1 .breadcrumbs {
+      width: calc(100% - 10px) !important;
+    }
+
+    .layout-1 .categoryPage.withLeftParametrization .mainContent,
+    .layout-1 .categoryPage.withSidebar .mainContent {
+      flex-grow: 1;
+      width: 100% !important;
+      max-width: 1085px;
+      min-width: 0;
+    }
+
+    .detail-page .left-cnt {
+      max-width: 595px;
+      width: calc(100% - 660px);
+    }
+
+    .layout-1 .ldesc.article {
+      width: 90% !important;
+      max-width: 1025px;
+    }
+
+    .price {
+      flex-wrap: wrap;
+    }
+
+    #page > *:not(#content0c) {
+      display: none;
+    }
   }
 }
 
 @-moz-document domain("x.com") {
-	[data-testid="sidebarColumn"],
-	[data-testid="DMDrawer"],
-	a[href="/i/grok"],
-	a[href="/seigiard/lists"],
-	a[href="/jobs"],
-	a[href="/seigiard/communities"],
-	[data-testid="premium-signup-tab"],
-	[data-testid="vo-signup-tab"],
-	[data-testid="AppTabBar_More_Menu"],
-	[data-testid="AppTabBar_Explore_Link"],
-	[data-testid="GrokDrawer"] {
-		display: none;
-	}
+  [data-testid="sidebarColumn"],
+  [data-testid="DMDrawer"],
+  a[href="/i/grok"],
+  a[href="/seigiard/lists"],
+  a[href="/jobs"],
+  a[href="/seigiard/communities"],
+  [data-testid="premium-signup-tab"],
+  [data-testid="vo-signup-tab"],
+  [data-testid="AppTabBar_More_Menu"],
+  [data-testid="AppTabBar_Explore_Link"],
+  [data-testid="GrokDrawer"] {
+    display: none;
+  }
 }
 
 @-moz-document domain("habr.com") {
@@ -54,15 +83,23 @@
 
 @-moz-document domain("wikipedia.com"), domain("wikipedia.org") {
   body {
-    --font-size-medium:1rem;
-    --line-height-medium:1.75;
+    --font-size-medium: 1rem;
+    --line-height-medium: 1.75;
     font-family: system-ui, sans-serif;
   }
 
-  .mw-body h1, .mw-body .mw-heading1, .mw-body-content h1, .mw-body-content .mw-heading1, .mw-body-content h2, .mw-body-content .mw-heading2 {
-    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+  .mw-body h1,
+  .mw-body .mw-heading1,
+  .mw-body-content h1,
+  .mw-body-content .mw-heading1,
+  .mw-body-content h2,
+  .mw-body-content .mw-heading2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, serif;
   }
-  .mw-body h1, .mw-body .mw-heading1, .mw-body-content h1, .mw-body-content .mw-heading1 {
+  .mw-body h1,
+  .mw-body .mw-heading1,
+  .mw-body-content h1,
+  .mw-body-content .mw-heading1 {
     font-size: 2rem;
   }
 
